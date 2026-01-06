@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="book" aria-label="Portfolio a libro">
+    <div class="cover">
+      <div class="cover__badge">Portfolio 2024</div>
+      <div>
+        <p class="cover__eyebrow">Collezione selezionata</p>
+        <h1 class="cover__title">Book</h1>
+        <p class="cover__subtitle">Esperienze digitali & visual design</p>
+      </div>
+      <div class="cover__footer">
+        <span>Nome Cognome</span>
+        <span class="separator">—</span>
+        <span>Designer</span>
+      </div>
+    </div>
+
+    <div class="pages">
+      <section class="page page--left" aria-labelledby="toc-title">
+        <header class="page__header">
+          <span class="page__label" id="toc-title">Indice</span>
+          <div class="page__accent">
+            <div class="page__accent-media">
+              <img
+                src="assets/symbol.png"
+                alt="Simbolo decorativo"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.add('is-visible');"
+              />
+              <div class="page__accent-placeholder" aria-hidden="true">HERO IMAGE</div>
+            </div>
+            <span>Sezioni chiave</span>
+          </div>
+        </header>
+        <nav aria-label="Indice del portfolio">
+          <ul class="toc">
+            <li class="toc__item" data-target="intro">
+              <button type="button" aria-pressed="false">
+              <span class="toc__chapter">01</span>
+              <span class="toc__title">Introduzione</span>
+              <span class="toc__hint">Statement e principi</span>
+              </button>
+            </li>
+            <li class="toc__item" data-target="case-studies">
+              <button type="button" aria-pressed="false">
+              <span class="toc__chapter">02</span>
+              <span class="toc__title">Case Studies</span>
+              <span class="toc__hint">UX, UI, prototipi</span>
+              </button>
+            </li>
+            <li class="toc__item" data-target="visuals">
+              <button type="button" aria-pressed="false">
+              <span class="toc__chapter">03</span>
+              <span class="toc__title">Visuals</span>
+              <span class="toc__hint">Illustrazioni e layout</span>
+              </button>
+            </li>
+            <li class="toc__item" data-target="about">
+              <button type="button" aria-pressed="false">
+              <span class="toc__chapter">04</span>
+              <span class="toc__title">About</span>
+              <span class="toc__hint">Profilo e contatti</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="page page--right">
+        <header class="page__header">
+          <span class="page__label">Sezione corrente</span>
+          <div class="page__status" id="page-status" role="status" aria-live="polite">Seleziona una voce dall'indice</div>
+        </header>
+        <div class="page__content">
+          <h2 class="page__title" id="page-title">Seleziona una sezione</h2>
+          <p id="page-description">
+            Questa pagina mostrerà il contenuto della sezione scelta nell'indice. Usa
+            l'elenco nella pagina sinistra per navigare tra le parti del portfolio e
+            aggiornare questo pannello.
+          </p>
+          <div class="page__note" id="page-note">
+            Suggerimento: integra immagini di progetto, mockup e brevi descrizioni per ogni
+            capitolo. Aggiungi anche una call-to-action verso il tuo sito o profili social.
+          </div>
+          <ul class="page__list" id="page-highlights" aria-label="Punti chiave della sezione"></ul>
+          <div class="page__tags" id="page-tags" aria-label="Tag della sezione">
+            <span class="tag">Portfolio</span>
+            <span class="tag">UX/UI</span>
+            <span class="tag">Branding</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
